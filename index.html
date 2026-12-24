@@ -4,51 +4,212 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ghanshyam Fulzele – Insurance Advisor, Warora</title>
-<meta name="description" content="Ghanshyam Fulzele, life insurance advisor in Warora, Maharashtra. Premium reminders and policy service for LIC policyholders.">
+<meta name="description" content="Ghanshyam Fulzele – life insurance advisor in Warora, Maharashtra. LIC policies, premium reminders, revival and claim help. Call +91 99238 47695.">
+<meta name="theme-color" content="#0b4f6c">
+<meta property="og:title" content="Ghanshyam Fulzele – Insurance Advisor, Warora">
+<meta property="og:description" content="LIC policies, premium reminders, revival and claim help for families in Warora.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b4f6c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3EGF%3C/text%3E%3C/svg%3E">
 <style>
-  :root { --ink:#1d2433; --muted:#5b6475; --accent:#0b6e4f; --bg:#f6f7f9; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-  main { max-width:720px; margin:0 auto; padding:48px 20px; }
-  .card { background:#fff; border-radius:14px; padding:32px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
-  h1 { margin:0 0 4px; font-size:1.9rem; }
-  .role { color:var(--accent); font-weight:600; margin:0 0 20px; }
-  h2 { font-size:1.15rem; margin:28px 0 8px; }
-  ul { padding-left:20px; margin:8px 0; }
-  .contact { display:inline-block; margin-top:8px; padding:10px 18px; border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
-  .mr { color:var(--muted); }
-  footer { text-align:center; color:var(--muted); font-size:.9rem; margin-top:24px; }
-  footer a { color:var(--muted); }
+  :root {
+    --navy:#0b3b52; --teal:#0b4f6c; --gold:#f2b134; --ink:#18212b; --muted:#5d6977;
+    --line:#e6eaef; --bg:#f7f9fb; --card:#ffffff; --green:#1fa855;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans Devanagari",sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  a { color:inherit; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+
+  /* header */
+  header { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:var(--navy); }
+  .logo { width:38px; height:38px; border-radius:10px; background:var(--teal); color:#fff; display:grid; place-items:center; font-weight:800; letter-spacing:.5px; }
+  .nav nav a { text-decoration:none; color:var(--muted); margin-left:22px; font-size:.95rem; }
+  .nav nav a:hover { color:var(--teal); }
+
+  /* hero */
+  .hero { background:linear-gradient(135deg,var(--navy) 0%,var(--teal) 100%); color:#fff; padding:72px 0 88px; position:relative; overflow:hidden; }
+  .hero::after { content:""; position:absolute; right:-120px; top:-120px; width:420px; height:420px; border-radius:50%; background:rgba(242,177,52,.12); }
+  .hero .wrap { position:relative; z-index:1; display:grid; grid-template-columns:1.3fr 1fr; gap:40px; align-items:center; }
+  .badge { display:inline-block; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25); padding:6px 14px; border-radius:99px; font-size:.85rem; margin-bottom:18px; }
+  .hero h1 { font-size:clamp(2rem,4.5vw,3rem); line-height:1.15; margin-bottom:10px; }
+  .hero .role { font-size:1.2rem; color:var(--gold); font-weight:600; margin-bottom:16px; }
+  .hero p.lead { font-size:1.08rem; opacity:.92; max-width:540px; }
+  .hero p.mr { opacity:.8; margin-top:8px; max-width:540px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:13px 22px; border-radius:10px; font-weight:600; text-decoration:none; font-size:1rem; transition:transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform:translateY(-1px); box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .btn-gold { background:var(--gold); color:#1d1500; }
+  .btn-wa { background:var(--green); color:#fff; }
+  .btn svg { width:20px; height:20px; }
+  .hero-card { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2); border-radius:18px; padding:26px; }
+  .stat { display:flex; gap:14px; align-items:flex-start; padding:12px 0; border-bottom:1px solid rgba(255,255,255,.14); }
+  .stat:last-child { border-bottom:0; }
+  .stat b { display:block; font-size:1.05rem; }
+  .stat span { opacity:.8; font-size:.92rem; }
+  .dot { flex:0 0 36px; height:36px; border-radius:10px; background:rgba(242,177,52,.18); color:var(--gold); display:grid; place-items:center; font-weight:800; }
+
+  /* sections */
+  section { padding:72px 0; }
+  .eyebrow { color:var(--teal); font-weight:700; text-transform:uppercase; letter-spacing:1.2px; font-size:.8rem; }
+  h2 { font-size:clamp(1.5rem,3vw,2rem); margin:6px 0 10px; color:var(--navy); }
+  .sub { color:var(--muted); max-width:620px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:34px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:26px; }
+  .card .ic { width:46px; height:46px; border-radius:12px; background:#e8f2f6; color:var(--teal); display:grid; place-items:center; margin-bottom:14px; }
+  .card .ic svg { width:24px; height:24px; }
+  .card h3 { font-size:1.1rem; margin-bottom:6px; }
+  .card p { color:var(--muted); font-size:.96rem; }
+  .card .mr { margin-top:8px; font-size:.9rem; color:#7a8592; }
+
+  .alt { background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:34px; counter-reset:s; }
+  .step { position:relative; padding:26px 24px 24px; border-radius:16px; background:var(--bg); border:1px solid var(--line); }
+  .step::before { counter-increment:s; content:counter(s); position:absolute; top:-14px; left:22px; width:30px; height:30px; border-radius:50%; background:var(--teal); color:#fff; display:grid; place-items:center; font-weight:700; font-size:.9rem; }
+  .step h3 { font-size:1.02rem; margin-bottom:4px; }
+  .step p { color:var(--muted); font-size:.95rem; }
+  .note { margin-top:22px; padding:14px 18px; border-left:4px solid var(--gold); background:#fff8e8; border-radius:8px; color:#5b4a1d; font-size:.95rem; }
+
+  .contact { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:30px; }
+  .contact .card a { text-decoration:none; color:var(--teal); font-weight:600; }
+  .row { display:flex; gap:12px; align-items:flex-start; padding:10px 0; }
+  .row svg { flex:0 0 22px; width:22px; height:22px; color:var(--teal); margin-top:2px; }
+
+  footer { background:var(--navy); color:rgba(255,255,255,.75); padding:28px 0; font-size:.9rem; }
+  footer .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; }
+  footer a { color:#fff; }
+
+  .wa-float { position:fixed; right:18px; bottom:18px; width:56px; height:56px; border-radius:50%; background:var(--green); display:grid; place-items:center; box-shadow:0 8px 22px rgba(0,0,0,.25); z-index:20; }
+  .wa-float svg { width:30px; height:30px; color:#fff; }
+
+  @media (max-width:860px) {
+    .hero .wrap, .contact { grid-template-columns:1fr; }
+    .grid, .steps { grid-template-columns:1fr; }
+    .nav nav { display:none; }
+    .hero { padding:52px 0 64px; }
+    section { padding:56px 0; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <div class="card">
-    <h1>Ghanshyam Fulzele</h1>
-    <p class="role">Insurance Advisor · Warora, Maharashtra · CM Club Member, Branch 99B</p>
 
-    <p>Helping families in and around Warora with their LIC life insurance policies for many years:
-       choosing a plan, paying premiums on time, and getting help with revival and claims.</p>
-    <p class="mr">वरोरा व परिसरातील कुटुंबांना LIC विमा पॉलिसीसाठी मदत — योजना निवड, हप्ते वेळेवर भरणे, पुनरुज्जीवन व दावे.</p>
-
-    <h2>Services</h2>
-    <ul>
-      <li>New life insurance policies and plan guidance</li>
-      <li>Premium due reminders on WhatsApp (English and Marathi)</li>
-      <li>Help with lapsed policy revival, loans and maturity/claim paperwork</li>
-    </ul>
-
-    <h2>Premium reminders on WhatsApp</h2>
-    <p>Policyholders may receive a WhatsApp reminder a few days before a premium falls due, and before the grace period ends.
-       Reply <strong>STOP</strong> at any time to stop these reminders.</p>
-
-    <h2>Contact</h2>
-    <p>Phone / WhatsApp: <strong>+91 99238 47695</strong><br>Warora, Dist. Chandrapur, Maharashtra, India</p>
-    <a class="contact" href="tel:+919923847695">Call +91 99238 47695</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="logo">GF</span> Ghanshyam Fulzele</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#reminders">Premium reminders</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-  <footer>
-    <a href="privacy.html">Privacy policy</a> · © Ghanshyam Fulzele
-  </footer>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">CM Club Member · Branch 99B, Warora</span>
+        <h1>Ghanshyam Fulzele</h1>
+        <div class="role">Life Insurance Advisor · Warora</div>
+        <p class="lead">Helping families in Warora and nearby villages choose the right LIC policy, keep premiums on time,
+          and get help with revival, loans and claims, with personal service you can call anytime.</p>
+        <p class="mr">वरोरा व परिसरातील कुटुंबांसाठी LIC विमा सल्ला — योग्य पॉलिसी, वेळेवर हप्ते, पुनरुज्जीवन, कर्ज आणि दाव्यांसाठी वैयक्तिक मदत.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href="tel:+919923847695">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call 99238 47695
+          </a>
+          <a class="btn btn-wa" href="https://wa.me/919923847695" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.1z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="stat"><div class="dot">✓</div><div><b>500+ families</b><span>trust us with their policies</span></div></div>
+        <div class="stat"><div class="dot">₹</div><div><b>Never miss a premium</b><span>WhatsApp reminder before every due date</span></div></div>
+        <div class="stat"><div class="dot">☎</div><div><b>One call away</b><span>Personal help in Marathi, Hindi and English</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="eyebrow">Services</div>
+      <h2>Everything for your policy, in one place</h2>
+      <p class="sub">From choosing a plan to the day it matures, we take care of the paperwork and follow-ups so you don't have to.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>New policies</h3>
+          <p>Honest guidance on LIC plans for life cover, children's education, savings and retirement.</p>
+          <p class="mr">नवीन पॉलिसी — योग्य योजनेचा सल्ला</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+          <h3>Premium reminders</h3>
+          <p>A WhatsApp reminder before your premium is due and before the grace period ends. Auto-debit (NACH) customers are told too.</p>
+          <p class="mr">हप्ता देय होण्यापूर्वी WhatsApp वर आठवण</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div>
+          <h3>Revival, loans and claims</h3>
+          <p>Restart a lapsed policy, take a policy loan, or get maturity and claim money with all forms handled for you.</p>
+          <p class="mr">बंद पॉलिसी सुरू करणे, कर्ज व दावे</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reminders" class="alt">
+    <div class="wrap">
+      <div class="eyebrow">Premium reminders</div>
+      <h2>How the WhatsApp reminders work</h2>
+      <p class="sub">So that no family's policy lapses by mistake, policyholders get a short message on WhatsApp in English or Marathi.</p>
+      <div class="steps">
+        <div class="step"><h3>Before the due date</h3><p>A reminder with your policy number, amount and due date.</p></div>
+        <div class="step"><h3>Auto-debit customers</h3><p>If your premium is paid by NACH, a note to keep enough balance in the bank.</p></div>
+        <div class="step"><h3>Before grace ends</h3><p>If the premium is still unpaid, one more reminder before the grace period ends.</p></div>
+      </div>
+      <div class="note">Don't want reminders? Reply <strong>STOP</strong> to any message and they will stop. For any question, call <a href="tel:+919923847695">99238 47695</a>.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="eyebrow">Contact</div>
+      <h2>Talk to us</h2>
+      <p class="sub">Call or WhatsApp for any policy question, a premium payment, or a new plan.</p>
+      <div class="contact">
+        <div class="card">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div><b>Phone / WhatsApp</b><br><a href="tel:+919923847695">+91 99238 47695</a></div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><b>Area</b><br>Warora, Dist. Chandrapur, Maharashtra</div></div>
+        </div>
+        <div class="card">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 22c0-4 4-7 8-7s8 3 8 7"/></svg>
+            <div><b>Ghanshyam Fulzele</b><br>Life Insurance Advisor · CM Club Member<br>LIC Branch 99B, Warora</div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div><b>Languages</b><br>मराठी · हिंदी · English</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© Ghanshyam Fulzele, Insurance Advisor, Warora</span>
+    <span><a href="privacy.html">Privacy policy</a></span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919923847695" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.1z"/></svg>
+</a>
+
 </body>
 </html>
